@@ -30,6 +30,7 @@ from pathlib import Path
 
 from pydantic import ValidationError
 
+from . import __version__
 from .batch import run_batch
 from .diff import diff_programs
 from .export_csv import to_csv
@@ -37,7 +38,6 @@ from .generator import generate
 from .models import CommissioningProgram, VehicleSpec
 from .otx_export import to_otx_xml
 from .validator import is_valid, validate_program
-from . import __version__
 
 # Issue #27: file loading (a missing/unreadable path, malformed JSON, or a
 # file that doesn't match the expected VehicleSpec/CommissioningProgram
