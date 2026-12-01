@@ -7,7 +7,7 @@ pydantic==2.13.4
 pydantic-settings==2.14.2
 
 # HTTP client for calling OpenAI-compatible LLM endpoints
-httpx==0.28.1
+httpx==0.29.0
 
 # Learned step-duration model (closed-form linear regression, no ML framework needed)
 # Range (not a hard pin) so pip can resolve a wheel on both Python 3.11 and
