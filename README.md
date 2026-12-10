@@ -526,3 +526,7 @@ here — it's built for serverless functions, not a persistent Python process.
 MIT — see [LICENSE](LICENSE).
 
 Built by **Vishesh Srivastava** · [visheshsrivastava.com](https://visheshsrivastava.com)
+
+## Contributing
+
+Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for setup steps, and check issues labeled [`good first issue`](https://github.com/iamvisheshsrivastava/spec2program/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) if you want a place to start.
