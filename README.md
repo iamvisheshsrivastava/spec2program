@@ -203,6 +203,11 @@ rather than crashing.
 | `POST` | `/api/optimize/channel-sweep` | Cycle time for channel counts 1..N, to plot diminishing returns. |
 | `POST` | `/api/recover` | Given a program, a failed step, and why it failed, generate a validated corrective retry sub-program. |
 | `POST` | `/api/export/otx` | Export a `CommissioningProgram` as OTX-style XML. |
+| `POST` | `/api/compare` | Compare two commissioning programs by step order. |
+
+To compare a previously approved program with a newly generated one, pass the
+approved program as `program_a` and the new program as `program_b`. The response
+lists added, removed, and modified steps relative to `program_a`.
 
 Interactive API docs are available at `/docs` (Swagger UI, provided by FastAPI).
 
@@ -509,7 +514,6 @@ here — it's built for serverless functions, not a persistent Python process.
 - Retrain the duration model (and re-run AutoML selection) on real
   commissioning telemetry once available, replacing the synthetic stand-in
   dataset.
-- Diff view: compare a generated program against a previously approved one.
 - Richer process-standard DSL, checked automatically by the validator.
 - SOVD support alongside UDS (see above).
 - An optimal (not just greedy-heuristic) solver for the channel-constrained
